@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Islombek | Premium Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050816;
+overflow-x:hidden;
+color:white;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-2;
+}
+
+.overlay{
+position:fixed;
+width:100%;
+height:100%;
+background:linear-gradient(to bottom right,rgba(0,0,0,.3),rgba(0,0,40,.7));
+z-index:-1;
+}
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(15px);
+z-index:999;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#00e5ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:65px;
+margin-bottom:15px;
+}
+
+.hero span{
+color:#00e5ff;
+}
+
+.hero p{
+font-size:22px;
+opacity:.9;
+max-width:700px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:16px 45px;
+background:#00e5ff;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:50px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 30px #00e5ff;
+}
+
+section{
+padding:100px 10%;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+padding:30px;
+margin:25px 0;
+border-radius:20px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 35px rgba(0,229,255,.4);
+}
+
+footer{
+text-align:center;
+padding:40px;
+opacity:.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<canvas id="bg"></canvas>
+
+<div class="overlay"></div>
+
+<nav>
+
+<div class="logo">ISLOMBEK</div>
+
+<ul>
+<li><a href="#">Bosh sahifa</a></li>
+<li><a href="#about">Men haqimda</a></li>
+<li><a href="#projects">Loyihalar</a></li>
+<li><a href="#contact">Aloqa</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>Salom, Men <span>Islombek</span></h1>
+
+<p>
+Premium darajadagi zamonaviy shaxsiy veb-sayt.
+HTML, CSS va JavaScript yordamida yaratilgan.
+</p>
+
+<a href="#about" class="btn">Boshlash</a>
+
+</div>
+
+</section>
